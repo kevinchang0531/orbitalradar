@@ -3,10 +3,10 @@
   "noradId": "66666",
   "epoch": "2026-12-24T11:28:53.465376",
   "inclinationDeg": 97.6527,
-  "eccentricity": 0.0008078,
+  "eccentricity": 0.00080783,
   "meanMotionRevPerDay": 15.00990007,
   "periodMinutes": 95.94,
   "source": "CelesTrak GP Data",
   "sourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=66666&FORMAT=JSON",
-  "refreshedAt": "2026-12-24T22:50:01.636Z"
+  "refreshedAt": "2026-12-25T05:55:54.366Z"
 }
