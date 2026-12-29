@@ -1,12 +1,12 @@
 {
   "name": "FORMOSAT-8A",
   "noradId": "66666",
-  "epoch": "2026-12-29T05:04:37.560576",
+  "epoch": "2026-12-29T05:04:37.559712",
   "inclinationDeg": 97.6525,
-  "eccentricity": 0.00075448,
+  "eccentricity": 0.0007545,
   "meanMotionRevPerDay": 15.00999057,
   "periodMinutes": 95.94,
   "source": "CelesTrak GP Data",
   "sourceUrl": "https://celestrak.org/NORAD/elements/gp.php?CATNR=66666&FORMAT=JSON",
-  "refreshedAt": "2026-12-29T12:27:57.896Z"
+  "refreshedAt": "2026-12-29T21:11:01.138Z"
 }
